@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "hajigarclient",
+    "name": "Hajigar Client",
+    "description": "Hajigar Client - PvP / BedWars client-side mod with custom menu and utilities.",
+    "version": "1.0",
+    "mcversion": "1.8.9",
+    "authorList": ["Hajigar"],
+    "dependencies": []
+  }
+]
